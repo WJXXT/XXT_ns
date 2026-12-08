@@ -66,3 +66,39 @@
 - GitHub Pages：https://docs.github.com/en/pages
 - App 隐私信息：https://developer.apple.com/app-store/app-privacy-details/
 - Apple 标准 EULA：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+
+## 安时当前 CocoaPods 依赖核查记录
+
+用户提供的 Podfile 依赖：
+
+- 图片/照片：Kingfisher、YPImagePicker、SKPhotoBrowser
+- 网络请求：Moya（是否实际联网、发送哪些字段由应用业务代码决定）
+- 本地存储：MMKV
+- UI/交互/布局：SnapKit、JXSegmentedView、SwifterSwift、HandyJSON、ProgressHUD、CYLTabBarController、Hero、SwiftEntryKit、MJRefresh、IQKeyboardManagerSwift、HorizonCalendar、Shuffle-iOS
+- 调试：LookinServer（Podfile 限定 Debug configuration）
+
+这些名称本身不足以证明应用完全没有任何第三方数据传输。发布前请：
+1. 检查 Moya Target、Endpoint、Plugin、Provider 的实际请求配置和调用点。
+2. 全局搜索 URLSession、Alamofire、Moya、Kingfisher 的远程 URL、埋点、日志、崩溃上报代码。
+3. 检查各依赖当前锁定版本的 PrivacyInfo.xcprivacy 和隐私清单要求。
+4. 检查 Release 构建是否排除了 LookinServer。
+5. 在干净设备上运行 Release 包，观察应用启动、添加药品、拍照、查看历史等流程的网络请求。
+6. 根据真实行为完成 App Store Connect App Privacy 问卷；不要因为依赖是开源库就直接选择“不收集数据”。
+
+
+## 本次最终图标
+`app-icons/` 包含基于用户本轮提供的正确安时图标制作的三个 1024×1024 版本：
+- `Any-Appearance.png`：原始青绿色渐变图形与白色方形画布。
+- `Dark.png`：同一图形在深色背景上的适配版本。
+- `Tinted.png`：透明背景的单色图形版本。
+
+三版均不添加外层模拟圆角、外框或外部阴影。iOS 会自行应用图标遮罩。
+
+## 最终政策规则
+- 删除药品：同时删除关联服药计划，保留历史记录。
+- 历史记录：用户可在历史记录页面单独删除。
+- 全部数据：当前版本不提供一键清空全部数据功能。
+- iCloud：开发者表示已配置排除安时数据备份；上线前仍须通过实际设备备份测试验证。
+- 开发者身份：个人 Apple Developer 账号；请按实际法律披露要求核实是否需展示真实姓名/联系地址。
+- 适用法律：仍需由运营者根据实际情况确认，不能使用未核实的占位内容正式发布。
