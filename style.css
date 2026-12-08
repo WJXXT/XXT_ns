@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap');
+:root{--brand:#05877E;--ink:#18312e;--muted:#657875;--line:#e3eeeb;--soft:#f3f8f7}
+*{box-sizing:border-box}body{margin:0;background:#fbfdfc;color:var(--ink);font:15px/1.8 "Noto Sans SC",-apple-system,BlinkMacSystemFont,sans-serif}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+header{height:72px;max-width:1000px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;font-size:20px}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,#39d2b0,#05877E);display:grid;place-items:center;color:white}
+nav{display:flex;gap:22px;font-size:13px}nav a{color:var(--muted)}
+main{max-width:900px;margin:auto;padding:0 24px}.hero{padding:88px 0 58px;max-width:720px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--brand);font-weight:700}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.22;letter-spacing:-.04em;margin:14px 0 20px}h1 em{font-style:normal;color:var(--brand)}
+.lead,.hero p{color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:10px 18px;border-radius:11px;font-weight:600;font-size:14px}.primary{background:var(--brand);color:white}.secondary{border:1px solid #cfe2de;background:white}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:12px 0 64px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}.card b{font-size:18px}.card p{font-size:13px;color:var(--muted)}
+section.links{border-top:1px solid var(--line);padding:32px 0 72px}.links a{margin-right:26px;font-weight:600}
+.doc{max-width:760px;padding-top:58px;padding-bottom:80px}.doc h1{font-size:42px}.doc h2{font-size:20px;margin:34px 0 8px}.doc p,.doc li{color:#405450;font-size:14px}.doc ul{padding-left:22px}.meta{font-size:12px;color:#879693;margin:20px 0 28px}.notice{background:#fff8e8;border:1px solid #f0e1bd;border-radius:12px;padding:15px 17px;color:#705a2b;font-size:13px;margin:24px 0}.contact{border:1px solid var(--line);background:white;border-radius:12px;padding:16px}.small{font-size:12px!important;color:#899795!important}footer{max-width:1000px;margin:auto;border-top:1px solid var(--line);padding:22px 24px 32px;color:#879693;font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:650px){header{padding:0 18px}nav{gap:12px;font-size:12px}main{padding:0 18px}.hero{padding:62px 0 42px}.cards{grid-template-columns:1fr}.doc{padding-top:40px}.doc h1{font-size:35px}footer{padding:20px 18px;display:block}}
