@@ -1,4 +1,4 @@
-# 安时 · 隐私政策与使用条款网站
+# 药叮 · 隐私政策与使用条款网站
 
 本目录是可部署到 GitHub Pages 的静态网站，包含首页、隐私政策、使用条款和统一样式。
 
@@ -56,7 +56,7 @@
 
 ### 6. 配置 App Store Connect 和 App
 - 在 App Store Connect 的 App 信息中填写 Privacy Policy URL。
-- 在 App 的“设置 → 关于安时/法律信息”中提供隐私政策和使用条款链接。
+- 在 App 的“设置 → 关于药叮/法律信息”中提供隐私政策和使用条款链接。
 - 如使用自定义 EULA，按 Apple 要求配置；若不提供自定义 EULA，Apple 标准 EULA 通常适用。Apple 标准协议：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ## 更新页面
@@ -68,7 +68,7 @@
 - Apple 标准 EULA：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 
-## 安时当前 CocoaPods 依赖核查记录
+## 药叮当前 CocoaPods 依赖核查记录
 
 用户提供的 Podfile 依赖：
 
@@ -88,7 +88,7 @@
 
 
 ## 本次最终图标
-`app-icons/` 包含基于用户本轮提供的正确安时图标制作的三个 1024×1024 版本：
+`app-icons/` 包含基于用户本轮提供的正确药叮图标制作的三个 1024×1024 版本：
 - `Any-Appearance.png`：原始青绿色渐变图形与白色方形画布。
 - `Dark.png`：同一图形在深色背景上的适配版本。
 - `Tinted.png`：透明背景的单色图形版本。
@@ -99,6 +99,6 @@
 - 删除药品：同时删除关联服药计划，保留历史记录。
 - 历史记录：用户可在历史记录页面单独删除。
 - 全部数据：当前版本不提供一键清空全部数据功能。
-- iCloud：开发者表示已配置排除安时数据备份；上线前仍须通过实际设备备份测试验证。
+- iCloud：开发者表示已配置排除药叮数据备份；上线前仍须通过实际设备备份测试验证。
 - 开发者身份：个人 Apple Developer 账号；请按实际法律披露要求核实是否需展示真实姓名/联系地址。
 - 适用法律：仍需由运营者根据实际情况确认，不能使用未核实的占位内容正式发布。
